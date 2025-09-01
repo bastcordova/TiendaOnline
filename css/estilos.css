@@ -1,0 +1,14 @@
+main > .container{
+    padding: 30px 0;
+}
+
+/* Cambiar el color de la flecha de "prev" a gris */
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23808080' viewBox='0 0 16 16'%3E%3Cpath d='M11.354 1.354a.5.5 0 0 0-.708-.708l-6 6a.5.5 0 0 0 0 .708l6 6a.5.5 0 0 0 .708-.708L5.707 8l5.647-5.646z'/%3E%3C/svg%3E");
+}
+
+/* Cambiar el color de la flecha de "next" a gris */
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23808080' viewBox='0 0 16 16'%3E%3Cpath d='M4.646 1.354a.5.5 0 0 1 .708-.708l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354z'/%3E%3C/svg%3E");
+}
+
